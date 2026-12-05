@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/mekmek02/cerita-pendek-animasi-20261205/rank.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 [![reward](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/mekmek02/cerita-pendek-animasi-20261205/reward.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 
-A 992-character Indonesian short story written to be turned into an AI animation: one elderly kite maker, one red stingray kite hooked on the edge of the sky, and a sea lifted like wet cloth. The program deterministically writes the story to `entry.txt` in the output directory (`/output` by default).
+A 993-character Indonesian short story written to be turned into an AI animation: one elderly kite maker, one red stingray kite hooked on the edge of the sky, and a sea lifted like wet cloth. The program deterministically writes the story to `entry.txt` in the output directory (`/output` by default).
 
 ## Run it
 

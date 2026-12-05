@@ -6,17 +6,17 @@ from pathlib import Path
 
 ENTRY = """Benang Terakhir
 
-Mbah Rukmi, 78 tahun, pembuat layangan terakhir di kampung yang lautnya surut tiga musim. Perahu miring di lumpur retak. Telinganya makin tuli; ia ingin mendengar ombak sekali lagi.
+Mbah Rukmi, pembuat layangan terakhir di kampung yang lautnya surut tiga musim. Perahu miring di lumpur retak, jaring kering di tiang. Tiap pagi kerang di telinga tulinya hanya mendesis. Ia ingin mendengar ombak sekali lagi.
 
-Senja itu ia menyeret pari merah sebesar pintu, rambut peraknya dikepang benang. Tak ada angin. Ia berlari pincang melewati perahu karam, menarik, berlari lagi. Pari itu naik menembus awan; benangnya tersangkut di tepi langit.
+Senja itu ia menyeret pari merah sebesar pintu, kepang peraknya terikat benang. Tanpa angin, ia berlari pincang melewati perahu karam, menarik, berlari lagi. Pari naik menembus awan; benangnya tersangkut di tepi langit.
 
-Ia menarik. Langit berkerut seperti kain basah. Laut di cakrawala terangkat, menggantung di udara, ikan perak meluncur di lipatannya.
+Ia menarik. Langit berkerut seperti kain basah. Laut terangkat menggantung; ikan perak meluncur di lipatannya.
 
-Benang melukai telapaknya. Menarik terus merobek langit; melepas kehilangan pari terakhir buatannya. Ia menatapnya lama, lalu menggigit benang.
+Benang melukai telapaknya. Menarik terus merobek langit; melepas kehilangan pari terakhirnya. Ia menatap lama, lalu menggigit benang.
 
-Pari merah berputar, siripnya mengepak sungguhan. Langit jatuh jadi hujan. Lumpur berubah laut, perahu terangkat, ombak menghantam tiang rumah.
+Pari berputar, siripnya mengepak sungguhan. Langit jatuh jadi hujan. Lumpur jadi laut, perahu terangkat, ombak menghantam tiang rumah.
 
-Di perahu yang bergoyang, Mbah Rukmi tertawa mendengar ombak. Di air jernih, pari merah berenang menjauh, mengepak sekali—seperti melambai."""
+Di perahu bergoyang, Mbah Rukmi tertawa: ombak terdengar jelas, bukan desis kerang. Pari merah berenang menjauh, mengepak sekali—seperti melambai."""
 
 
 def main() -> None:
